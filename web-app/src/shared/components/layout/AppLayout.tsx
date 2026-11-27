@@ -23,6 +23,14 @@ export function AppLayout() {
             </li>
             <li>
               <Link
+                to="/validador"
+                className={location.pathname === '/validador' ? 'active' : ''}
+              >
+                Validador CPF/CNPJ
+              </Link>
+            </li>
+            <li>
+              <Link
                 to="/pomodoro"
                 className={location.pathname === '/pomodoro' ? 'active' : ''}
               >

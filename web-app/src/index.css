@@ -678,6 +678,133 @@ a:hover {
   padding: 3rem 0;
 }
 
+/* ===== Validator (CPF/CNPJ) ===== */
+
+.validator-card__field {
+  flex: 1;
+  min-width: 14rem;
+}
+
+.validator-card__input {
+  width: 100%;
+  max-width: 20rem;
+  letter-spacing: 0.06em;
+}
+
+.validator-card__input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.6;
+}
+
+.validator-card__input--valid {
+  color: var(--accent-green);
+  border-color: var(--accent-green);
+}
+
+.validator-card__input--invalid {
+  color: var(--accent-pink);
+  border-color: var(--accent-pink);
+}
+
+.validator-card__input--valid:focus {
+  border-color: var(--accent-green);
+  box-shadow: 0 0 0 2px #4ade8026;
+}
+
+.validator-card__input--invalid:focus {
+  border-color: var(--accent-pink);
+  box-shadow: 0 0 0 2px #f472b626;
+}
+
+.generator-card__btn--ghost {
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border-primary);
+}
+
+.generator-card__btn--ghost:hover {
+  color: var(--text-primary);
+  border-color: var(--text-muted);
+  background: var(--bg-hover);
+  box-shadow: none;
+  transform: none;
+}
+
+.generator-card__btn--ghost:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.validator-result__item {
+  align-items: flex-start;
+}
+
+.validator-result__item--valid {
+  border-color: #4ade804d;
+  background: #4ade800a;
+}
+
+.validator-result__item--invalid {
+  border-color: #f472b64d;
+  background: #f472b60a;
+}
+
+.validator-result__item--valid:hover {
+  border-color: var(--accent-green);
+}
+
+.validator-result__item--invalid:hover {
+  border-color: var(--accent-pink);
+}
+
+.validator-result__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.validator-result__line {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.validator-result__status {
+  font-family: var(--font-mono);
+  font-size: var(--text-h2);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.validator-result__status--valid {
+  color: var(--accent-green);
+}
+
+.validator-result__status--invalid {
+  color: var(--accent-pink);
+}
+
+.validator-result__message {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+}
+
+.validator-result__digits {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  padding-top: 0.35rem;
+}
+
+@media (width <= 639px) {
+  .validator-result__digits {
+    display: none;
+  }
+}
+
 /* ===== Pomodoro ===== */
 
 .pomodoro-page__layout {
